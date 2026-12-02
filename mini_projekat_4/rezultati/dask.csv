@@ -1,0 +1,5 @@
+verzija,radnici,vrijeme_s,ubrzanje
+pandas,1,0.71,1.0
+dask 1 radnik(a),1,1.52,0.47
+dask 2 radnik(a),2,0.86,0.82
+dask 4 radnik(a),4,0.51,1.37

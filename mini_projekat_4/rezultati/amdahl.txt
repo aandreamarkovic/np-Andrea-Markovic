@@ -1,0 +1,3 @@
+Dask 1 radnik: 1.52 s, Dask 4 radnika: 0.51 s, ubrzanje S = 2.97
+Amdahl: p = (1 - 1/S) / (1 - 1/n) = 0.88 -> paralelizabilan dio oko 88 %
+Maksimalno teorijsko ubrzanje 1/(1-p) = 8.7x
